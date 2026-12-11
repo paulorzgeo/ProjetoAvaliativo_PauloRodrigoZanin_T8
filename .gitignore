@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ==========================================
+# Complementares para o default do gitignore
+# ==========================================
+
+# Dados brutos e arquivos baixados
+data/
+
+# Credenciais do Kaggle
+kaggle.json
+.kaggle/
+
+# Configurações locais do VSCode
+.vscode/
+
