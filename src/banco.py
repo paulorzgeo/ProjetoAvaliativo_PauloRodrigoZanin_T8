@@ -50,3 +50,13 @@ def inserir_lote(comando, dados, tamanho_lote=1000):
         raise RuntimeError(f"Erro ao inserir dados em lote: {erro}")
     finally:
         conexao.close()
+
+# Teste da conexão com o banco de dados
+
+if __name__ == "__main__":
+    try:
+        conexao = conectar_bd()
+        print("Conexão com PostgreSQL estabelecida com sucesso!")
+        conexao.close()
+    except Exception as erro:
+        print(f"Falha na conexão: {erro}")
