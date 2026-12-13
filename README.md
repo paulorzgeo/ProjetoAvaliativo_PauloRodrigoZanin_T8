@@ -10,7 +10,7 @@ Como transformar grandes volumes de dados operacionais do varejo, frequentemente
 
 Construir um pipeline em Python e PostgreSQL que baixe dados de um repositório público da internet, preserve os registros originais na camada Raw, transforme e modele os registros na camada Silver e produza métricas e gráficos de negócio na camada Gold.
 
-# Perguntas de negócio:
+# Perguntas de negócio
 
 1-Quais são as 5 lojas com maior receita líquida no período?
 
